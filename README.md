@@ -264,3 +264,16 @@ go run cmd/main.go
 
 
 ```
+# Auth Service (JWT) - Go (Gin + Redis)
+
+Simple centralized authentication service using JWT (HS256). Implements:
+- Access tokens (short-lived)
+- Refresh tokens (long-lived, stored in Redis)
+- Token rotation on refresh
+- Logout (deletes refresh token + blacklists access token)
+
+## Quickstart
+
+1. Start Redis (local):
+```bash
+docker run -p 6379:6379 -d redis
